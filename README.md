@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+Hello, I'm Suhyeok Jeon. Welcome to my profile!
 <!--
 **tngur0114/tngur0114** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
