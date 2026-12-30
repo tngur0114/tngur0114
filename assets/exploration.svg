@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="242" viewBox="0 0 1080 242">
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#254055" fill="none"/></pattern><linearGradient id="scan"><stop stop-color="#49ebc4" stop-opacity=".55"/><stop offset="1" stop-color="#49ebc4" stop-opacity=".04"/></linearGradient></defs>
+<rect width="1080" height="242" rx="16" fill="#0b192a"/>
+<rect x="540" width="540" height="242" rx="16" fill="url(#grid)"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="48" y="59" fill="#65e7c5" font-size="16" letter-spacing="3">MOBILE ROBOTICS</text><text x="45" y="133" fill="#f4f9ff" font-size="60" font-weight="bold">Suhyeok Jeon</text><text x="48" y="188" font-size="24" fill="#b9d1e7">SLAM  ·  Autonomous Exploration</text></g>
+<g stroke="#7392ad" stroke-width="5" fill="none" stroke-linejoin="round"><path d="M590 36H775V79M838 36H1020V87M590 36V202H696M752 202H1020V154M661 36V100H734M828 202V166M946 36V68M661 202V156H742"/></g>
+<path d="M621 177V149Q621 129 643 129H758Q779 129 798 144L825 144" stroke="#66e6c6" stroke-width="3" stroke-dasharray="7 6" fill="none"/><circle cx="621" cy="177" r="5" fill="#66e6c6"/>
+<g transform="translate(825 144) rotate(-17)"><path d="M0 0L129 -82A153 153 0 0 1 129 82Z" fill="url(#scan)"/>
+<path d="M37.8 -24.3A45 45 0 0 1 37.8 24.3" stroke="#56dcbc" stroke-opacity=".65" fill="none"/><path d="M70.56 -45.36A84 84 0 0 1 70.56 45.36" stroke="#56dcbc" stroke-opacity=".65" fill="none"/><path d="M103.32 -66.42A123 123 0 0 1 103.32 66.42" stroke="#56dcbc" stroke-opacity=".65" fill="none"/><path d="M128.51999999999998 -82.62A153 153 0 0 1 128.51999999999998 82.62" stroke="#56dcbc" stroke-opacity=".65" fill="none"/>
+<circle r="20" fill="#102e42" stroke="#64efd0" stroke-width="2"/><path d="M13 0L-8 -9L-4 0L-8 9Z" fill="#f3fffd"/></g>
+<g fill="#ffc875"><circle cx="1015" cy="94" r="3.5"/><circle cx="1020.0488259088473" cy="104" r="3.5"/><circle cx="1020.455784560954" cy="114" r="3.5"/><circle cx="1015.8467200483592" cy="124" r="3.5"/><circle cx="1010.4591850281524" cy="134" r="3.5"/><circle cx="1009.2464543520211" cy="144" r="3.5"/></g></svg>
